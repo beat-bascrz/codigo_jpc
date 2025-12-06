@@ -635,7 +635,7 @@
     </div>
 
     <script>
-        // Elementos do DOM
+        //Elementos do DOM
         const loginBtn = document.getElementById('loginBtn');
         const registerBtn = document.getElementById('registerBtn');
         const loginModal = document.getElementById('loginModal');
@@ -651,7 +651,7 @@
         const customDonateBtn = document.getElementById('custom-donate');
         const joinBtn = document.getElementById('joinBtn');
 
-        // Abrir modais
+        //Abrir modais
         loginBtn.addEventListener('click', () => {
             loginModal.style.display = 'flex';
         });
@@ -664,7 +664,7 @@
             registerModal.style.display = 'flex';
         });
 
-        // Fechar modais
+        //Fechar modais
         closeLoginModal.addEventListener('click', () => {
             loginModal.style.display = 'none';
         });
@@ -681,7 +681,7 @@
             registerModal.style.display = 'none';
         });
 
-        // Fechar modal ao clicar fora
+        //Fechar modal ao clicar fora
         window.addEventListener('click', (e) => {
             if (e.target === loginModal) {
                 loginModal.style.display = 'none';
@@ -691,13 +691,13 @@
             }
         });
 
-        // Processar formulários
+        //Processar formulários
         loginForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const email = document.getElementById('loginEmail').value;
             const password = document.getElementById('loginPassword').value;
             
-            // Aqui você implementaria a lógica de autenticação
+            //Implementar a lógica de autenticação
             alert(`Login realizado com: ${email}`);
             loginModal.style.display = 'none';
         });
@@ -714,19 +714,19 @@
                 return;
             }
             
-            // Aqui você implementaria a lógica de cadastro
+            //Implementar a lógica de cadastro
             alert(`Cadastro realizado para: ${name} (${email})`);
             registerModal.style.display = 'none';
         });
 
-        // Confirmar presença em eventos
+        //Confirmar presença em eventos
         attendButtons.forEach(button => {
             button.addEventListener('click', () => {
                 const eventId = button.getAttribute('data-event');
                 const eventTitle = button.closest('.event-card').querySelector('.event-title').textContent;
                 
-                // Verificar se o usuário está logado
-                // Aqui você implementaria a verificação de autenticação
+                //Verificar se o usuário está logado
+                //Implementar a verificação de autenticação
                 
                 alert(`Presença confirmada no evento: ${eventTitle}`);
                 button.textContent = 'Presença Confirmada';
@@ -735,7 +735,7 @@
             });
         });
 
-        // Processar doações
+        //Processar doações
         donateButtons.forEach(button => {
             button.addEventListener('click', () => {
                 const amount = button.getAttribute('data-amount');
@@ -753,13 +753,14 @@
         });
 
         function processDonation(amount) {
-            // Verificar se o usuário está logado
-            // Aqui você implementaria a verificação de autenticação
+            //Verificar se o usuário está logado
+            //Implementar a verificação de autenticação
             
             alert(`Obrigado pela sua doação de R$ ${amount}!`);
             
-            // Aqui você implementaria a integração com o gateway de pagamento
+            //Implementar a integração com o gateway de pagamento
         }
     </script>
 </body>
+
 </html>
